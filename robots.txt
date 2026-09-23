@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nmljrb.cn/sitemap.xml

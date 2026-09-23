@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "dd6ce88beb5143c6b777d4cf",
+  "owner": "xrfqywhwctd",
+  "repo": "page-8bac610e68f8f1347a8f1983",
+  "title": "tadm科学基地(tadm)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8bac610e68f8f1347a8f1983",
+      "a": "tadm科学基地(tadm)",
+      "b": "机场官网线路发布页",
+      "entity": "tadm科学基地(tadm)",
+      "brand": "tadm科学基地(tadm)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ff6504484a15451bc04d279e173d9436f1f1f85b126757c22d3a9d8b89ef762c",
+      "content": {
+        "primary_entity": "tadm科学基地(tadm)",
+        "keyword1": "tadm科学基地(tadm)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，再依客户端文档填入订阅链接。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后，按客户端文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置",
+          "AI_DESCRIPTION": "，tadm科学基地提供基础版、旗舰版与团队版三档订阅，按月或按年付费，流量从每月100GB到1000GB，在线设备数从3台到20台，旗舰版附带IPLC专线优化和优先工单支持。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备，含IPLC专线；团队版每月1000GB、20台设备，支持企业定制路由。",
+          "AI_FAQ_ANSWER_2": "基础版和旗舰版年付分别为150元和350元，团队版年付850元，相比月付均有一定节省。",
+          "AI_FAQ_ANSWER_3": "在客户端内找到订阅导入功能，粘贴购买后获得的订阅链接，更新节点列表即可。具体步骤以对应客户端的文档说明为准。",
+          "AI_FAQ_ANSWER_4": "打开套餐对比选择适合档位，完成支付后在账户内复制订阅链接，再到客户端配置。",
+          "AI_FAQ_ANSWER_5": "旗舰版有IPLC专线游戏加速优化，适合对延迟敏感的场景；普通流媒体需求选择基础版即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "按年付和按月付价格相差多少？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入到客户端？",
+          "AI_FAQ_QUESTION_4": "如何购买并开始使用tadm科学基地？",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线适合什么场景？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐选择到客户端配置，按实际需求逐步操作。",
+          "AI_FEATURES_TITLE": "使用要点",
+          "AI_FEATURE_TEXT_1": "基础版¥15/月适合单人轻度使用，旗舰版¥35/月覆盖大部分流媒体与游戏场景。",
+          "AI_FEATURE_TEXT_2": "按同时在线设备数挑选：3台、5台或20台，对应不同档位套餐。",
+          "AI_FEATURE_TEXT_3": "年付方案价格更低，如旗舰版年付¥350，适合长期稳定使用。",
+          "AI_FEATURE_TITLE_1": "按需求选套餐",
+          "AI_FEATURE_TITLE_2": "核对设备数量",
+          "AI_FEATURE_TITLE_3": "考虑付费周期",
+          "AI_GUIDE_INTRO": "先确定套餐和适配要求，再依客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "tadm科学基地提供基础版、旗舰版与团队版三档订阅，按月或按年付费，流量与设备数按档位区分，旗舰版含IPLC专线优化。",
+          "AI_HERO_SUBTITLE": "tadm科学基地订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "年付价格更优",
+          "AI_HIGHLIGHT_3": "按设备数配置",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，年付分别为¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据流量、设备数和预算，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统和在线数量。",
+          "AI_STEP_TEXT_3": "购买后复制订阅链接，按客户端文档完成导入与节点更新。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "tadm科学基地订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nmljrb.cn",
+    "host": "nmljrb.cn"
+  },
+  "file_hashes": {
+    "index.html": "14957a93fc0a7cb64825a4790ebd1a0dbf5ec6df9059d679e1cd21cc86eb7357",
+    "sitemap.xml": "88cb12be3f6c350dd9bb4f32d8a507abcd9b13c8d78bfbe0da1eae86f0700dfb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8c4dac99ffa1c501bff5c04a4c5c54f59c954772cea022e89b0f8f504f433f4c",
+    "robots.txt": "96c4ca064451f169cdda27dd2591a13ddf43a99778917fe06da46ac4fa4f10c3",
+    "d360a4b565617cc859ebc469c2ad0e32.txt": "7cb7bd2b154d2bb8eb7b9ded286e19073143d024a116c60f75611c1690ff4f5f"
+  },
+  "revision": "dc49b618ae83805f8c2ce2b4d9f16874f88177401d7c1565e2c98b6ec6a6710d"
+}
